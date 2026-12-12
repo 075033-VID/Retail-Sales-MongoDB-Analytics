@@ -101,3 +101,9 @@ Database setup and aggregation analysis are completed. Dashboard development, fi
 ## Academic Purpose
 
 This project has been developed for academic learning in Big Data Management and Analytics.
+## Live Interactive Dashboard
+
+[View MongoDB Atlas Dashboard](https://charts.mongodb.com/charts-retail_analytics_project-scrfysa/public/dashboards/331cc18b-400f-4d73-a448-10a6212cd75c)
+The dashboard contains 15 interactive visualizations
+covering sales, customer behaviour, product performance,
+geographical analysis and returns.
