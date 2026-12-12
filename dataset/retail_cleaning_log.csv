@@ -1,0 +1,9 @@
+Check,Records
+Original records,541909
+Exact duplicates removed,5268
+Missing descriptions replaced,1454
+Missing customer IDs retained,135037
+Sales,524878
+Returns,9251
+Adjustments,2512
+Final records,536641

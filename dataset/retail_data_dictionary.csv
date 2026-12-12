@@ -1,0 +1,14 @@
+Field,Type,Meaning
+InvoiceNo,String,Invoice identifier
+StockCode,String,Product identifier
+Description,String,Product description
+Quantity,Integer,Signed item quantity
+InvoiceDate,Date,Source invoice date/time encoded as UTC for storage; source timezone not verified
+UnitPrice,Number,Unit price in GBP
+CustomerID,Nullable string,Customer identifier; null if unknown
+Country,String,Customer country
+Revenue,Number,Signed quantity times unit price in GBP
+Month,String,Invoice month YYYY-MM
+Year,Integer,Invoice year
+HasCustomerID,Boolean,True if customer ID is known
+TransactionType,String,"Sale, Return or Adjustment classification"
